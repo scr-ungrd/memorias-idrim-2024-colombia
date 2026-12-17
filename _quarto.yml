@@ -10,6 +10,20 @@ book:
   back-to-top-navigation: true
   search: true
   repo-url: https://github.com/scr-ungrd/memorias-idrim-2024-colombia
+  # Barra superior institucional (azul UNGRD, mismo modelo de los demás sitios SCR)
+  navbar:
+    logo: images/logo-ungrd-blanco.svg
+    logo-alt: "UNGRD - Unidad Nacional para la Gestión del Riesgo de Desastres"
+    title: "Memorias IDRIM 2024"
+    background: "#222d5d"
+    foreground: "#ffffff"
+    pinned: true
+    right:
+      - icon: diagram-3-fill
+        href: "https://scr-ungrd.github.io/hub/"
+        aria-label: "HUB SCR — portal de proyectos"
+        target: _blank
+        rel: noopener noreferrer
   editor:
   - Ana Milena Prada
   - Ana María Cruz
@@ -238,7 +252,9 @@ format:
       - theme.css
       - theme.scss
       - lumen
-    css: styles.css
+    css:
+      - styles.css
+      - navbar-scr.css
     mainfont: Roboto
     monofont: Fira Code
     toc: true
